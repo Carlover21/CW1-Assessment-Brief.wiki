@@ -26,6 +26,22 @@ This world document contains all the testing and features
 ![image](https://user-images.githubusercontent.com/82425897/200208302-db889778-e23f-42e4-a9fc-7bd2907591fa.png)
 ### This is with the no answer
 ![image](https://user-images.githubusercontent.com/82425897/200208777-45602e9b-5c55-4746-92a9-15846e251527.png)
+### After you enter yes and the list of songs appears another question pops up about adding a new song
+![image](https://user-images.githubusercontent.com/82425897/200209245-14f8bc50-7b4f-4223-b038-7e189c4f5f5a.png)
+### If you type in yes other questions will appear it will ask for the song name and the artist and play count if no it will skip it and will do the remove song
+![image](https://user-images.githubusercontent.com/82425897/200209623-028bf05f-8ec2-4271-9b3d-d3711ad84e02.png)
+### This is if the answer is no
+![image](https://user-images.githubusercontent.com/82425897/200209862-c30633c9-cea6-4aa2-915c-b451ee26c846.png)
+### After you have entered the details of the song it will print out the list of songs again and will have the new song on the bottom of the list
+![image](https://user-images.githubusercontent.com/82425897/200210266-4d0fa42a-d0e0-4d6c-8ca4-de0b9c439d3f.png)
+### After the adding there is the removal and for that is the same thing you will have a question at first if the user wants to remove and then it will ask which song id number that wants to be deleted  then it will demand the approval of the user and then the list of songs will appear with a deleted song if the user answers no it will skip to the search 
+![image](https://user-images.githubusercontent.com/82425897/200210908-a0bc2df5-4442-45bc-9249-436e300b67ec.png)
+### Finally the search by number of counts there will be a question to enter a number of play counts to find all the songs that are over the playground submitted
+![image](https://user-images.githubusercontent.com/82425897/200211828-387184b6-ec4b-4e60-a3ff-bc6eb513d4e3.png)
+### And then the end message were it says good bye
+![image](https://user-images.githubusercontent.com/82425897/200212041-d472139e-2d10-405f-a546-54d67ca46a34.png)
+ 
+
 
 
 
