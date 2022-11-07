@@ -40,6 +40,10 @@ This world document contains all the testing and features
 ![image](https://user-images.githubusercontent.com/82425897/200211828-387184b6-ec4b-4e60-a3ff-bc6eb513d4e3.png)
 ### And then the end message were it says good bye
 ![image](https://user-images.githubusercontent.com/82425897/200212041-d472139e-2d10-405f-a546-54d67ca46a34.png)
+# Evaluation
+1. Play The song could not be played
+2. Remove the song by the name won't work
+3. Search songs by the name won't work
  
 
 
